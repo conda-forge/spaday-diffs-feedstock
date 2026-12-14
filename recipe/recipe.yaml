@@ -1,5 +1,5 @@
 context:
-  version: "0.1.0"
+  version: "0.1.1"
 
 package:
   name: spaday-diffs
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-diffs/spaday_diffs-${{ version }}.tar.gz
-  sha256: 221a6c267342b42d670b2e213a896c8b03a9d38f8356166dd12686e0a8cd2425
+  sha256: 3238ea825e1f62f70d75d6ae818186b3bd08d490d1e394c88d438262105c3f32
 
 build:
   number: 0
